@@ -1,0 +1,174 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 成人陪伴行业周报 · 2026-11-30</title><style>
+:root{--tx:#1d2330;--mut:#6b7385;--line:#e7e9ef;--bg:#f7f8fb;--acc:#7c4dff;--pink:#e2457a;--up:#16a34a;--down:#dc2626}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+header{max-width:1180px;margin:auto;padding:48px 28px 12px}.k{color:var(--acc);font-weight:700;letter-spacing:.18em;font-size:13px}
+h1{font-size:clamp(28px,4.5vw,44px);margin:.15em 0;letter-spacing:-.01em}.d{color:var(--mut)}
+nav{position:sticky;top:0;z-index:5;background:rgba(247,248,251,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:10px max(28px,calc((100vw - 1180px)/2 + 28px));scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;color:var(--tx);font-size:14px;padding:6px 14px;border-radius:999px;background:#fff;border:1px solid var(--line)}nav a:hover{border-color:var(--acc);color:var(--acc)}
+main{max-width:1180px;margin:auto;padding:12px 28px 60px}
+section{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 30px;margin:24px 0;scroll-margin-top:70px;box-shadow:0 1px 2px rgba(20,30,60,.04)}
+section.bare{background:none;border:0;box-shadow:none;padding:0}
+h2{font-size:24px;margin:0 0 18px;display:flex;align-items:center;gap:10px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.hc{display:block;text-decoration:none;color:var(--tx);background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;transition:.15s}
+.hc:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(124,77,255,.12)}
+.hm{font-size:38px;font-weight:800;line-height:1.1;background:linear-gradient(90deg,var(--acc),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:8px}
+.ht{font-size:17px;font-weight:600;line-height:1.45}
+.tier{margin-bottom:26px}.th{display:flex;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap}.note{color:var(--mut);font-size:14px}
+.badge{font-weight:800;font-size:14px;padding:4px 14px;border-radius:999px;color:#fff}.badge.head{background:#f59e0b}.badge.mid{background:#3b82f6}.badge.new{background:#10b981}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:12px}
+.pc{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fcfcfe}
+.pt{display:flex;align-items:center;gap:8px}.pn{font-weight:800;font-size:17px;flex:1}.pp{color:var(--mut);font-size:14px;margin:4px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:12.5px;padding:3px 9px;border-radius:999px;background:#f1f2f6;white-space:nowrap}
+.chip.price{background:#efe9ff;color:#5b34d6}.chip.traf{background:#eef4ff;color:#1e40af}.chip.up{background:#e7f8ee;color:var(--up)}.chip.down{background:#fdecec;color:var(--down)}.chip.mut{color:var(--mut)}
+b.up{color:var(--up);margin-right:3px}b.down{color:var(--down);margin-right:3px}
+a.src{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:7px;background:#f1f2f6;color:var(--acc);text-decoration:none;font-weight:700;font-size:13px}a.src:hover{background:var(--acc);color:#fff}
+.rf{font-size:12px;font-weight:800;color:#fff;background:var(--down);padding:2px 9px;border-radius:999px}.red{color:var(--down)}
+ul.b1{list-style:none;padding:0;margin:0}ul.b1 li{padding:9px 0 9px 22px;position:relative;border-bottom:1px dashed var(--line)}ul.b1 li:last-child{border:0}
+ul.b1 li:before{content:"";position:absolute;left:4px;top:19px;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.ac{border-radius:16px;padding:18px 20px}.ac h3{margin:0 0 8px;font-size:20px}
+.ac ul{margin:0;padding-left:18px}.ac li{margin:6px 0}.bor{background:#eef4ff}.bor h3{color:#1d4ed8}.def{background:#fdecec}.def h3{color:#b91c1c}.try{background:#e7f8ee}.try h3{color:#15803d}
+details{margin-top:16px;border-top:1px solid var(--line);padding-top:10px}summary{cursor:pointer;color:var(--acc);font-weight:600;font-size:15px}
+.full{font-size:15px;color:#333}.full table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}.full th,.full td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.full a,section a:not(.src):not(.hc){color:var(--acc)}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:10px 0 40px}
+@media(max-width:760px){.acts{grid-template-columns:1fr}section{padding:20px 18px}main,header{padding-left:16px;padding-right:16px}body{font-size:16px}.hm{font-size:32px}}
+@media print{nav{display:none}body{background:#fff}section,.hc,.pc{break-inside:avoid;box-shadow:none}details{display:block}details>*{display:block}}
+</style></head><body>
+<header><div class="k">SEXLOOP · 情报研究部</div><h1>AI 成人陪伴行业周报</h1><div class="d">2026-11-30 · 覆盖 11/17–11/29（11/23 期未发，按两周增量） · 流量均为第三方估算</div></header>
+<nav><a href="#hero">要点</a><a href="#track">上期跟踪</a><a href="#land">赛道全景</a><a href="#dyn">动态与数据</a><a href="#grow">增长打法</a><a href="#risk">合规</a><a href="#act">行动建议</a><a href="#more">值得关注</a></nav>
+<main>
+<section id="hero" class="bare"><div class="hero">
+<a class="hc" href="https://www.smh.com.au/business/companies/inside-the-australian-led-company-making-millions-from-ai-porn-20261123-p61dj0.html" target="_blank" rel="noopener"><div class="hm">$221M</div><div class="ht">Candy 融资材料自称年化 $2.21 亿；获客超收入 65%；2025 年盈利 $400 万</div></a>
+<a class="hc" href="https://ppc.land/character-ai-drops-request-to-hide-who-backs-its-10m-bidder/" target="_blank" rel="noopener"><div class="hm">Octave</div><div class="ht">C.AI $10M 买方披露母基金；听证改 12/7–8；是否有其他竞价未公开</div></a>
+<a class="hc" href="https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age" target="_blank" rel="noopener"><div class="hm">英区加门</div><div class="ht">Ofcom 讨论文件 + 多家竞品对英国做年龄核验；已建 SEX-527</div></a>
+<a class="hc" href="https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law" target="_blank" rel="noopener"><div class="hm">澳洲立法</div><div class="ht">Digital Duty of Care 通过，12 个月后生效；已建 SEX-528</div></a>
+<a class="hc" href="https://linear.app/sexloop/issue/SEX-508" target="_blank" rel="noopener"><div class="hm">508 未动</div><div class="ht">需求池两周无状态变化；苹果声明窗口已开 14 天</div></a>
+</div></section>
+
+<section id="track"><h2>上期需求跟踪</h2>
+<ul class="b1">
+<li><b>本周无状态变化。</b> 池内条目相对 11/16 简报全部维持原状。</li>
+<li><b>SEX-508 苹果 18+ 声明</b>：Backlog → <span style="color:#6b7385">仍在池</span>；窗口已开 <b>14 天</b>，截止 2027-01-12，建议马上排期 <a class="src" href="https://linear.app/sexloop/issue/SEX-508" target="_blank" rel="noopener">↗</a></li>
+<li><b>SEX-514 / 515</b>：上期新建，仍 Backlog → <span style="color:#6b7385">仍在池</span>；Candy 已把授权分身写成官方政策 <a class="src" href="https://linear.app/sexloop/issue/SEX-514" target="_blank" rel="noopener">↗</a></li>
+<li><b>SEX-483 / 503</b>：In Review / In Progress → <span style="color:#1d4ed8">进行中</span>（无变化）</li>
+<li><b>496–499 / 504</b> → <span style="color:#6b7385">仍在池</span>；482 / 510 / 481 已完成；502 / 509 已归档，不重建</li>
+</ul>
+<details><summary>展开完整内容</summary><div class="full">
+<p>上期（11/16）新建及更早入库的【情报研究部】条目，本周在 Linear「需求池」状态如下。因 11/23 期未发，本次对照的是 11/16 报告。</p>
+<table>
+<thead><tr><th>Issue</th><th>标题</th><th>Linear 状态</th><th>报告侧标注</th></tr></thead>
+<tbody>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-508">SEX-508</a></td><td>App Store Dating and Relationships 声明与 18+</td><td>Backlog</td><td><strong>仍在池</strong>（窗口已开 14 天）</td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-514">SEX-514</a></td><td>评估官方授权创作者 AI 分身</td><td>Backlog</td><td><strong>仍在池</strong>（上期新建，无变化）</td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-515">SEX-515</a></td><td>禁止未授权真实人物形象/姓名并设限期下架</td><td>Backlog</td><td><strong>仍在池</strong>（上期新建，无变化）</td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-483">SEX-483</a></td><td>公开每次动作的金币价格</td><td>In Review</td><td><strong>进行中</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-503">SEX-503</a></td><td>短剧主导航 + 固定更新节奏</td><td>In Progress</td><td><strong>进行中</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-496">SEX-496</a></td><td>轻量自定义角色</td><td>Backlog</td><td><strong>仍在池</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-497">SEX-497</a></td><td>首期与续费价同屏</td><td>Backlog</td><td><strong>仍在池</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-498">SEX-498</a></td><td>禁止假直播人数</td><td>Backlog</td><td><strong>仍在池</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-499">SEX-499</a></td><td>首月优惠 A/B</td><td>Backlog</td><td><strong>仍在池</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-504">SEX-504</a></td><td>成人广告网络小预算试验</td><td>Backlog</td><td><strong>仍在池</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-482">SEX-482</a></td><td>上线语音能力</td><td>Done</td><td><strong>已完成</strong>（上期已报）</td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-510">SEX-510</a></td><td>欧盟 AI Act Art.50 周期性披露</td><td>Done</td><td><strong>已完成</strong>（上期已报）</td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-481">SEX-481</a></td><td>用现有场景做连续短剧</td><td>Done</td><td><strong>已完成</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-502">SEX-502</a></td><td>多州 2027 年龄核验</td><td>已归档</td><td><strong>已归档</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-509">SEX-509</a></td><td>英威真实感成人图合规闸门</td><td>已归档</td><td><strong>已归档</strong></td></tr>
+</tbody>
+</table>
+<p>要点：<strong>没有任何状态变化</strong>。SEX-508 最急；514 / 515 仍未排期。</p>
+</div></details></section>
+
+<section id="land"><h2>赛道全景</h2>
+<div class="tier"><div class="th"><span class="badge head">头部</span><span class="note">十一月流量榜尚未刷新，仍停在 2026-10</span></div>
+<div class="grid">
+<div class="pc"><div class="pt"><div class="pn">Character.AI</div><a class="src" href="https://ppc.land/character-ai-drops-request-to-hide-who-backs-its-10m-bidder/" target="_blank" rel="noopener">↗</a></div><div class="pp">「更新」Octave Fund I 现身；$10M 地板；听证 12/7–8</div><div class="chips"><span class="chip mut">是否有其他竞价未公开</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Candy AI</div><a class="src" href="https://www.smh.com.au/business/companies/inside-the-australian-led-company-making-millions-from-ai-porn-20261123-p61dj0.html" target="_blank" rel="noopener">↗</a></div><div class="pp">融资材料自称年化 $221M；分身政策成文；创作者 19 人</div><div class="chips"><span class="chip price">材料自称，非审计</span><span class="chip traf">Similarweb 月访客约 3100 万</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Joi</div><a class="src" href="https://elizareport.com/changelog/" target="_blank" rel="noopener">↗</a></div><div class="pp">BLACKFRIDAY60，宣传年付六折</div><div class="chips"><span class="chip mut">注册前不标价、不标截止日期</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">OurDream</div><a class="src" href="https://elizareport.com/changelog/" target="_blank" rel="noopener">↗</a></div><div class="pp">无新 Feature Friday；英区真实核验；年付首月金币翻倍</div><div class="chips"><span class="chip up">标价未改</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Janitor AI</div><a class="src" href="https://elizareport.com/changelog/" target="_blank" rel="noopener">↗</a></div><div class="pp">11/19 域名停约一天，11/20 恢复</div><div class="chips"><span class="chip mut">引导用 jani.com</span></div></div>
+</div></div>
+<div class="tier"><div class="th"><span class="badge mid">中部</span></div>
+<div class="grid">
+<div class="pc"><div class="pt"><div class="pn">GoLove</div><a class="src" href="https://elizareport.com/changelog/" target="_blank" rel="noopener">↗</a></div><div class="pp">页脚新增美国 Pyrois LLC（特拉华）</div><div class="chips"><span class="chip mut">产品功能无增量</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Secrets</div><a class="src" href="https://elizareport.com/changelog/" target="_blank" rel="noopener">↗</a></div><div class="pp">S6 按条 10 Moments；英区门口自拍核验；黑五倒计时改四次</div><div class="chips"><span class="chip price">Ultimate 首年 $249.99</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Lovescape</div><a class="src" href="https://elizareport.com/changelog/" target="_blank" rel="noopener">↗</a></div><div class="pp">英区要年龄确认；审核政策页被撤</div><div class="chips"><span class="chip mut">仅观察</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Talkie</div><a class="src" href="https://www.thebureauinvestigates.com/stories/2026-11-24/talkie-china-chatbot-children" target="_blank" rel="noopener">↗</a></div><div class="pp">苹果全球下架；英澳网页不可用</div><div class="chips"><span class="chip down">仍在 Google Play</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Chai / Kindroid</div><a class="src" href="https://elizareport.com/changelog/" target="_blank" rel="noopener">↗</a></div><div class="pp">Chai 收紧审核且核验不改尺度；Kindroid 徽章改为「聊天不卖」</div><div class="chips"><span class="chip mut">仅观察</span></div></div>
+</div></div>
+<div class="tier"><div class="th"><span class="badge new">最新 / 其他</span><span class="note">AI Haven 本期未见可确认的全新头部陪伴</span></div>
+<div class="grid">
+<div class="pc"><div class="pt"><div class="pn">OnlyKiss / Swipey</div></div><div class="pp">未见可核验官方增量</div><div class="chips"><span class="chip mut">同名财务公司 Swipey 勿混淆</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Soulkyn</div><a class="src" href="https://elizareport.com/changelog/" target="_blank" rel="noopener">↗</a></div><div class="pp">上线 Kyn VPN（年费 $72）</div><div class="chips"><span class="chip down">仅观察，不要学</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">GirlfriendGPT</div><a class="src" href="https://elizareport.com/changelog/" target="_blank" rel="noopener">↗</a></div><div class="pp">黑五年付下调，页内截止 12/4</div><div class="chips"><span class="chip price">Elite 年付 $239</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Sexloop</div><a class="src" href="https://aihaven.com/new/" target="_blank" rel="noopener">↗</a></div><div class="pp">AI Haven New 仍列 Freemium</div><div class="chips"><span class="chip mut">无新评测增量</span></div></div>
+</div></div>
+</section>
+
+<section id="dyn"><h2>动态与数据</h2>
+<ul class="b1">
+<li><b>Candy 融资材料</b>（SMH 11/23，公司自报）：年化 $US221M；2025 年收入 $48M、盈利 $4M；获客超过收入 65%；自称 200 万付费订阅。Similarweb 月独立访客约 3100 万，与 AlphaMoat 十月 6800 万访问量口径不同。 <a class="src" href="https://www.smh.com.au/business/companies/inside-the-australian-led-company-making-millions-from-ai-porn-20261123-p61dj0.html" target="_blank" rel="noopener">↗</a></li>
+<li><b>授权分身成文</b>：EverAI 11/16 政策要求书面合同与本人 significant control；创作者页 11/19 增至 19 人。2257 声明与「平台无真实个人」并列表述别扭。 <a class="src" href="https://helloeverai.zendesk.com/hc/en-us/articles/64386241415449-Digital-Twins" target="_blank" rel="noopener">↗</a></li>
+<li><b>C.AI</b>：Octave Fund I 为买方母公司；受托人反对整笔出售；12/4 将问询前 CEO（现迪士尼 CTO）Anand。 <a class="src" href="https://elevenflo.com/cases/character-technologies-inc-20283/analysis" target="_blank" rel="noopener">↗</a></li>
+<li><b>Gallup / 波士顿儿童医院</b>（16 国、15–22 岁 15,925 人）：WIRED 转述 33% 曾把 AI 当陪伴，每日 AI 用户中为 50%。相关不是因果。样本含未成年人，仅观察。 <a class="src" href="https://www.wired.com/story/over-a-third-of-gen-z-rely-on-ai-for-friendship/" target="_blank" rel="noopener">↗</a></li>
+<li>十一月流量榜未刷新。OurDream 年付首月金币加倍、标价不变。</li>
+</ul>
+<details><summary>展开完整内容</summary><div class="full">
+<p>法务负责人 Sokol 称 SMH 所见材料「严格保密」并要求不要发表，未就财务数字置评；同时确认分身须有书面合同。主体在马耳他，由悉尼的 Alexis Soulopoulis 牵头。合同控制范围与到期后分身如何处置，官方未公开。</p>
+<p>Ofcom 文件（Eliza 转述）：2026 年 5 月约 64 万（1%）英国上网成年人、约 11.4 万（5%）上网 15–17 岁访问过 Character.AI、PolyBuzz、Chai 和 SpicyChat。</p>
+</div></details></section>
+
+<section id="grow"><h2>增长打法</h2>
+<ul class="b1">
+<li>授权分身名单在加长，并配书面合同和聊天免责声明——仍走已在池的 SEX-514，不新建。</li>
+<li>OurDream 不改标价、只加倍年付首月金币，可放入仍在池的 SEX-499 思考，不硬建。</li>
+<li><b>不要学</b>：Secrets 四次改倒计时、Joi 注册前不公开价格、Soulkyn 推 VPN、Kindroid 把「不卖数据」改成「不卖聊天」。</li>
+<li>Candy 材料称获客支出超过收入 65%，可侧面印证仍在池的 SEX-504，不新建。</li>
+</ul>
+</section>
+
+<section id="risk"><h2>合规风险</h2>
+<ul class="b1">
+<li><span class="rf">新</span> <b>英国 OSA / Ofcom《Artificial Intimacy》</b>：讨论文件不是正式指引；能生成色情媒体可能要做高效年龄核验。已建 <a href="https://linear.app/sexloop/issue/SEX-527" target="_blank" rel="noopener">SEX-527</a>。 <a class="src" href="https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age" target="_blank" rel="noopener">↗</a></li>
+<li><span class="rf">新</span> <b>澳大利亚 Digital Duty of Care</b> 议会通过，12 个月后生效，罚款最高全球营收 5% 或 1.092 亿澳元。已建 <a href="https://linear.app/sexloop/issue/SEX-528" target="_blank" rel="noopener">SEX-528</a>。 <a class="src" href="https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law" target="_blank" rel="noopener">↗</a></li>
+<li>「更新」苹果窗口已开 14 天：AniSoul 升至 18+，BagelChat / PolyMate 升至 17+；22 个里仍有 18 个未改。SEX-508 仍在池，不新建。</li>
+<li>Talkie 因儿童向角色扮演被全球下架并封锁英澳网页。科罗拉多细则、纽约玩具禁令、OpenAI / Grok 诉讼——仅观察，不重建已归档的 SEX-502。</li>
+</ul>
+</section>
+
+<section id="act"><h2>给 Sexloop 的行动建议</h2>
+<div class="acts">
+<div class="ac bor"><h3>借鉴</h3><ul>
+<li>授权分身继续走 <a href="https://linear.app/sexloop/issue/SEX-514" target="_blank" rel="noopener">SEX-514</a>：先合同与聊天免责，再谈首页位。</li>
+<li>英区可参考 OurDream 的地理区分核验，写入 <a href="https://linear.app/sexloop/issue/SEX-527" target="_blank" rel="noopener">SEX-527</a>。</li>
+<li><a href="https://linear.app/sexloop/issue/SEX-503" target="_blank" rel="noopener">SEX-503</a> 短剧主导航仍进行中，做完。</li>
+</ul></div>
+<div class="ac def"><h3>防守</h3><ul>
+<li><b>马上排期 SEX-508</b>：窗口已开 14 天，截止 2027-01-12。</li>
+<li>英国网页核验走新条目 <a href="https://linear.app/sexloop/issue/SEX-527" target="_blank" rel="noopener">SEX-527</a>，不重建 502。</li>
+<li>澳大利亚 12 个月跑道走 <a href="https://linear.app/sexloop/issue/SEX-528" target="_blank" rel="noopener">SEX-528</a>，先盘点澳区流量。</li>
+<li><a href="https://linear.app/sexloop/issue/SEX-515" target="_blank" rel="noopener">SEX-515</a> 仍在池，建议赶在自定义角色放开前落地。</li>
+</ul></div>
+<div class="ac try"><h3>值得试</h3><ul>
+<li>年付不改标价、首月金币加倍，可并入仍在池的 SEX-499，不新建。</li>
+<li>仅观察：Gallup 33%、科罗拉多细则、Chai 核验不改审核、Kindroid 隐私文案、GoLove 美国法人、流量榜未刷新。</li>
+</ul></div>
+</div>
+</section>
+
+<section id="more"><h2>值得关注</h2>
+<ul class="b1">
+<li><a href="https://www.smh.com.au/business/companies/inside-the-australian-led-company-making-millions-from-ai-porn-20261123-p61dj0.html" target="_blank" rel="noopener">SMH：Candy / EverAI 融资材料</a></li>
+<li><a href="https://helloeverai.zendesk.com/hc/en-us/articles/64386241415449-Digital-Twins" target="_blank" rel="noopener">EverAI Digital Twins 官方政策</a> · <a href="https://airotic.net/news/candy-ai-digital-twins-policy-2257-statement-creators/" target="_blank" rel="noopener">AIrotic：2257 改写</a></li>
+<li><a href="https://ppc.land/character-ai-drops-request-to-hide-who-backs-its-10m-bidder/" target="_blank" rel="noopener">PPC Land：Octave Fund I</a> · <a href="https://elevenflo.com/cases/character-technologies-inc-20283/analysis" target="_blank" rel="noopener">ElevenFlo</a></li>
+<li><a href="https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age" target="_blank" rel="noopener">Ofcom Artificial Intimacy</a> · <a href="https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law" target="_blank" rel="noopener">澳 Duty of Care 部长公告</a></li>
+<li><a href="https://www.thebureauinvestigates.com/stories/2026-11-24/talkie-china-chatbot-children" target="_blank" rel="noopener">TBIJ：Talkie</a> · <a href="https://www.abc.net.au/news/2026-11-27/talkie-ai-app-blocked-taken-off-apple-store/107433834" target="_blank" rel="noopener">ABC</a></li>
+<li><a href="https://elizareport.com/changelog/" target="_blank" rel="noopener">Eliza changelog</a> · <a href="https://news.gallup.com/poll/716486/youth-wellbeing-matters-online-off.aspx" target="_blank" rel="noopener">Gallup</a> · <a href="https://www.wired.com/story/over-a-third-of-gen-z-rely-on-ai-for-friendship/" target="_blank" rel="noopener">WIRED 转述 33%</a></li>
+<li><a href="https://aihaven.com/news/" target="_blank" rel="noopener">AI Haven News</a> · <a href="https://aihaven.com/new/" target="_blank" rel="noopener">New</a>（仍列 Sexloop Freemium）</li>
+</ul>
+<p class="note">X：本周高曝光帖多为 Candy 联盟广告模板，没有可与上期 Bonnie Blue 帖相比的有机高互动；GoLove 官方账号仍在大量回复，无产品公告。</p>
+</section>
+</main>
+<footer>SEXLOOP · 情报研究部 · 2026-11-30 · 只写增量，不编造来源</footer>
+</body></html>
