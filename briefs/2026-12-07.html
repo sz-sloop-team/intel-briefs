@@ -1,0 +1,167 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 成人陪伴行业周报 · 2026-12-07</title><style>
+:root{--tx:#1d2330;--mut:#6b7385;--line:#e7e9ef;--bg:#f7f8fb;--acc:#7c4dff;--pink:#e2457a;--up:#16a34a;--down:#dc2626}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+header{max-width:1180px;margin:auto;padding:48px 28px 12px}.k{color:var(--acc);font-weight:700;letter-spacing:.18em;font-size:13px}
+h1{font-size:clamp(28px,4.5vw,44px);margin:.15em 0;letter-spacing:-.01em}.d{color:var(--mut)}
+nav{position:sticky;top:0;z-index:5;background:rgba(247,248,251,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:10px max(28px,calc((100vw - 1180px)/2 + 28px));scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;color:var(--tx);font-size:14px;padding:6px 14px;border-radius:999px;background:#fff;border:1px solid var(--line)}nav a:hover{border-color:var(--acc);color:var(--acc)}
+main{max-width:1180px;margin:auto;padding:12px 28px 60px}
+section{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 30px;margin:24px 0;scroll-margin-top:70px;box-shadow:0 1px 2px rgba(20,30,60,.04)}
+section.bare{background:none;border:0;box-shadow:none;padding:0}
+h2{font-size:24px;margin:0 0 18px;display:flex;align-items:center;gap:10px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.hc{display:block;text-decoration:none;color:var(--tx);background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;transition:.15s}
+.hc:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(124,77,255,.12)}
+.hm{font-size:38px;font-weight:800;line-height:1.1;background:linear-gradient(90deg,var(--acc),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:8px}
+.ht{font-size:17px;font-weight:600;line-height:1.45}
+.tier{margin-bottom:26px}.th{display:flex;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap}.note{color:var(--mut);font-size:14px}
+.badge{font-weight:800;font-size:14px;padding:4px 14px;border-radius:999px;color:#fff}.badge.head{background:#f59e0b}.badge.mid{background:#3b82f6}.badge.new{background:#10b981}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:12px}
+.pc{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fcfcfe}
+.pt{display:flex;align-items:center;gap:8px}.pn{font-weight:800;font-size:17px;flex:1}.pp{color:var(--mut);font-size:14px;margin:4px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:12.5px;padding:3px 9px;border-radius:999px;background:#f1f2f6;white-space:nowrap}
+.chip.price{background:#efe9ff;color:#5b34d6}.chip.traf{background:#eef4ff;color:#1e40af}.chip.up{background:#e7f8ee;color:var(--up)}.chip.down{background:#fdecec;color:var(--down)}.chip.mut{color:var(--mut)}
+b.up{color:var(--up);margin-right:3px}b.down{color:var(--down);margin-right:3px}
+a.src{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:7px;background:#f1f2f6;color:var(--acc);text-decoration:none;font-weight:700;font-size:13px}a.src:hover{background:var(--acc);color:#fff}
+.rf{font-size:12px;font-weight:800;color:#fff;background:var(--down);padding:2px 9px;border-radius:999px}.red{color:var(--down)}
+ul.b1{list-style:none;padding:0;margin:0}ul.b1 li{padding:9px 0 9px 22px;position:relative;border-bottom:1px dashed var(--line)}ul.b1 li:last-child{border:0}
+ul.b1 li:before{content:"";position:absolute;left:4px;top:19px;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.ac{border-radius:16px;padding:18px 20px}.ac h3{margin:0 0 8px;font-size:20px}
+.ac ul{margin:0;padding-left:18px}.ac li{margin:6px 0}.bor{background:#eef4ff}.bor h3{color:#1d4ed8}.def{background:#fdecec}.def h3{color:#b91c1c}.try{background:#e7f8ee}.try h3{color:#15803d}
+details{margin-top:16px;border-top:1px solid var(--line);padding-top:10px}summary{cursor:pointer;color:var(--acc);font-weight:600;font-size:15px}
+.full{font-size:15px;color:#333}.full table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}.full th,.full td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.full a,section a:not(.src):not(.hc){color:var(--acc)}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:10px 0 40px}
+@media(max-width:760px){.acts{grid-template-columns:1fr}section{padding:20px 18px}main,header{padding-left:16px;padding-right:16px}body{font-size:16px}.hm{font-size:32px}}
+@media print{nav{display:none}body{background:#fff}section,.hc,.pc{break-inside:avoid;box-shadow:none}details{display:block}details>*{display:block}}
+</style></head><body>
+<header><div class="k">SEXLOOP · 情报研究部</div><h1>AI 成人陪伴行业周报</h1><div class="d">2026-12-07 · 覆盖 11/30–12/7 · 流量均为第三方估算</div></header>
+<nav><a href="#hero">要点</a><a href="#track">上期跟踪</a><a href="#land">赛道全景</a><a href="#dyn">动态与数据</a><a href="#grow">增长打法</a><a href="#risk">合规</a><a href="#act">行动建议</a><a href="#more">值得关注</a></nav>
+<main>
+<section id="hero" class="bare"><div class="hero">
+<a class="hc" href="https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en" target="_blank" rel="noopener"><div class="hm">12/2 生效</div><div class="ht">欧盟 nudification 禁令上路；罚款最高 3500 万欧元或全球营业额 7%；已建 SEX-536</div></a>
+<a class="hc" href="https://ppc.land/smirks-and-pangs-wins-character-ai-auction-for-app-and-chats-at-24-7m/" target="_blank" rel="noopener"><div class="hm">$24.7M</div><div class="ht">C.AI 拍卖拍出 2460 万美元现金；听证改 12/14–15，出售尚未获批</div></a>
+<a class="hc" href="https://www.brisbanetimes.com.au/technology/australian-led-ai-porn-company-under-scrutiny-over-age-checks-20261130-p61h9v.html" target="_blank" rel="noopener"><div class="hm">eSafety</div><div class="ht">澳大利亚正在审查 Candy 年龄核验，尚无结论；已建 SEX-537</div></a>
+<a class="hc" href="https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content" target="_blank" rel="noopener"><div class="hm">IG 标注</div><div class="ht">未标注的写实 AI 内容移出推荐；标签本身不降权。仅观察</div></a>
+<a class="hc" href="https://linear.app/sexloop/issue/SEX-508" target="_blank" rel="noopener"><div class="hm">508 未动</div><div class="ht">需求池连续三周无状态变化；苹果声明窗口已开 21 天，还剩 36 天</div></a>
+</div></section>
+
+<section id="track"><h2>上期需求跟踪</h2>
+<ul class="b1">
+<li><b>本周仍无状态变化。</b> 池内【情报研究部】条目相对 11/30 简报全部维持原状。</li>
+<li><b>SEX-508 苹果 18+ 声明</b>：Backlog → <span style="color:#6b7385">仍在池</span>；窗口已开 <b>21 天</b>，截止 2027-01-12 还剩 <b>36 天</b>，建议马上排期 <a class="src" href="https://linear.app/sexloop/issue/SEX-508" target="_blank" rel="noopener">↗</a></li>
+<li><b>SEX-527 / 528</b>：上期新建，仍 Backlog → <span style="color:#6b7385">仍在池</span></li>
+<li><b>SEX-514 / 515</b>：仍 Backlog → <span style="color:#6b7385">仍在池</span>；欧盟禁令已生效，515 更紧迫</li>
+<li><b>SEX-483 / 503</b>：In Review / In Progress → <span style="color:#1d4ed8">进行中</span>（无变化）</li>
+<li>本期新建 <a href="https://linear.app/sexloop/issue/SEX-536" target="_blank" rel="noopener">SEX-536</a>（欧盟禁令）与 <a href="https://linear.app/sexloop/issue/SEX-537" target="_blank" rel="noopener">SEX-537</a>（澳 eSafety 现行核验）</li>
+</ul>
+<details><summary>展开完整内容</summary><div class="full">
+<p>上期（11/30）新建及更早入库的【情报研究部】条目，本周在 Linear「需求池」状态如下。</p>
+<table>
+<thead><tr><th>Issue</th><th>标题</th><th>Linear 状态</th><th>报告侧标注</th></tr></thead>
+<tbody>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-508">SEX-508</a></td><td>App Store Dating and Relationships 声明与 18+</td><td>Backlog</td><td><strong>仍在池</strong>（窗口已开 21 天，还剩 36 天）</td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-527">SEX-527</a></td><td>英国 OSA / Ofcom 年龄核验</td><td>Backlog</td><td><strong>仍在池</strong>（上期新建）</td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-528">SEX-528</a></td><td>澳大利亚 Duty of Care 12 个月预备</td><td>Backlog</td><td><strong>仍在池</strong>（上期新建）</td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-514">SEX-514</a></td><td>评估官方授权创作者 AI 分身</td><td>Backlog</td><td><strong>仍在池</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-515">SEX-515</a></td><td>禁止未授权真实人物形象/姓名</td><td>Backlog</td><td><strong>仍在池</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-483">SEX-483</a></td><td>公开每次动作的金币价格</td><td>In Review</td><td><strong>进行中</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-503">SEX-503</a></td><td>短剧主导航 + 固定更新节奏</td><td>In Progress</td><td><strong>进行中</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-496">SEX-496</a> / <a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-497">497</a> / <a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-498">498</a> / <a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-499">499</a> / <a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-504">504</a></td><td>自定义、续费同屏、假直播、首月 A/B、成人广告</td><td>Backlog</td><td><strong>仍在池</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-482">SEX-482</a> / <a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-510">510</a> / <a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-481">481</a></td><td>语音、欧盟披露、连续短剧</td><td>Done</td><td><strong>已完成</strong></td></tr>
+<tr><td><a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-502">SEX-502</a> / <a target="_blank" rel="noopener" href="https://linear.app/sexloop/issue/SEX-509">SEX-509</a></td><td>多州年龄核验、英威图像闸门</td><td>已归档</td><td><strong>已归档</strong></td></tr>
+</tbody>
+</table>
+<p>要点：<strong>没有任何状态变化</strong>。SEX-508 仍最急。本期新建 SEX-536、SEX-537。</p>
+</div></details></section>
+
+<section id="land"><h2>赛道全景</h2>
+<div class="tier"><div class="th"><span class="badge head">头部</span><span class="note">十一月流量榜尚未刷新，仍停在 2026-10</span></div>
+<div class="grid">
+<div class="pc"><div class="pt"><div class="pn">Character.AI</div><a class="src" href="https://ppc.land/smirks-and-pangs-wins-character-ai-auction-for-app-and-chats-at-24-7m/" target="_blank" rel="noopener">↗</a></div><div class="pp">「更新」拍出 $24.7M 现金；听证改 12/14–15；出售未获批</div><div class="chips"><span class="chip price">备份买方 $22.5M</span><span class="chip mut">迪士尼许可 $20M 另计</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Candy AI</div><a class="src" href="https://www.brisbanetimes.com.au/technology/australian-led-ai-porn-company-under-scrutiny-over-age-checks-20261130-p61h9v.html" target="_blank" rel="noopener">↗</a></div><div class="pp">eSafety 审查年龄核验，尚无结论；Shorts 继续轮换</div><div class="chips"><span class="chip down">已建 SEX-537</span><span class="chip mut">「3.3 亿」不是新营收</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">OurDream</div><a class="src" href="https://ourdream.ai/updates/feature-friday-16" target="_blank" rel="noopener">↗</a></div><div class="pp">补报 11/28 FF #16：文件夹选择器、重命名搜索、轮播声音</div><div class="chips"><span class="chip mut">12/4 当周无新公告</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Joi</div></div><div class="pp">本期未见可核验官方增量</div><div class="chips"><span class="chip mut">仅观察</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Janitor AI</div><a class="src" href="https://www.alphamoat.ai/en/ranking/ai-websites-global" target="_blank" rel="noopener">↗</a></div><div class="pp">榜单仍用 10 月 1.255 亿访问</div><div class="chips"><span class="chip traf">第三方，未刷新</span></div></div>
+</div></div>
+<div class="tier"><div class="th"><span class="badge mid">中部</span></div>
+<div class="grid">
+<div class="pc"><div class="pt"><div class="pn">Secrets</div><a class="src" href="https://wiki.secrets.ai/extra/changelog" target="_blank" rel="noopener">↗</a></div><div class="pp">v8.4.0 解锁媒体可保留；v8.4.1 降临日历补钥匙、通话重连</div><div class="chips"><span class="chip up">12/1 与 12/3</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">GoLove</div></div><div class="pp">官方 X 仍大量回复，无产品公告</div><div class="chips"><span class="chip mut">仅观察</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Kindroid</div><a class="src" href="https://kindroid.ai/v2/docs/age-verification/" target="_blank" rel="noopener">↗</a></div><div class="pp">11/30：付费即核验；被标记后 30 天未过 Yoti 则删号</div><div class="chips"><span class="chip mut">仅观察</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Talkie</div><a class="src" href="https://aicompanionsindex.com/reports/2026-12" target="_blank" rel="noopener">↗</a></div><div class="pp">仍未回 App Store，仍在 Play 与网页</div><div class="chips"><span class="chip down">无新增量</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Chai / Lovescape</div></div><div class="pp">本期未见可核验新公告</div><div class="chips"><span class="chip mut">仅观察</span></div></div>
+</div></div>
+<div class="tier"><div class="th"><span class="badge new">最新 / 其他</span><span class="note">AI Haven 本期未见可确认的全新头部陪伴</span></div>
+<div class="grid">
+<div class="pc"><div class="pt"><div class="pn">OnlyKiss / Swipey</div><a class="src" href="https://swipey.ai/updates" target="_blank" rel="noopener">↗</a></div><div class="pp">Swipey 官方日志仍停在 11/3；OnlyKiss 无核验增量</div><div class="chips"><span class="chip mut">仅观察</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Sexloop</div><a class="src" href="https://aihaven.com/new/" target="_blank" rel="noopener">↗</a></div><div class="pp">AI Haven New 仍列 Featured Freemium</div><div class="chips"><span class="chip mut">无新评测增量</span></div></div>
+<div class="pc"><div class="pt"><div class="pn">Instagram</div><a class="src" href="https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content" target="_blank" rel="noopener">↗</a></div><div class="pp">写实 AI 未标注即移出推荐</div><div class="chips"><span class="chip mut">仅观察</span></div></div>
+</div></div>
+</section>
+
+<section id="dyn"><h2>动态与数据</h2>
+<ul class="b1">
+<li><b>C.AI 拍卖</b>：12/1 多轮竞至午夜后。Smirks and Pangs <b>$24.7M 现金</b>加非现金对价拿下平台（未满 18 岁数据据称排除）；Immersive Holdings 备份 $22.5M；迪士尼许可 $20M（已付 $5.5M）。听证改 <b>12/14–15</b>，两项出售都未获批。ElevenFlo 按现金计，两笔都交割约 <b>$39.2M</b> 新现金；债务人称「至少 $52M」（含其他对价）。<a href="https://ppc.land/smirks-and-pangs-wins-character-ai-auction-for-app-and-chats-at-24-7m/" target="_blank" rel="noopener">PPC Land</a> · <a href="https://elevenflo.com/cases/character-technologies-inc-20283/analysis" target="_blank" rel="noopener">ElevenFlo</a></li>
+<li><b>Candy 营收表述</b>：布里斯班时报「约 3.3 亿」未标明币种，应对上期 SMH 的 $US221 million，不作为新数据。<a href="https://www.brisbanetimes.com.au/technology/australian-led-ai-porn-company-under-scrutiny-over-age-checks-20261130-p61h9v.html" target="_blank" rel="noopener">报道</a></li>
+<li><b>流量榜</b>：AlphaMoat / SeekTool 仍停在 2026-10（Candy 6800 万，+8.5%）。Arktan 未见新月。<a href="https://www.alphamoat.ai/en/ranking/ai-websites-global" target="_blank" rel="noopener">AlphaMoat</a></li>
+<li><b>Secrets / OurDream / Candy 产品</b>：Secrets 解锁媒体可留存；OurDream 补报 11/28 体验修补；Candy Shorts 继续轮换，含家庭禁忌题材，短剧不要学。</li>
+</ul>
+<details><summary>展开完整内容</summary><div class="full">
+<p>AI Companions Index 12/1 月报复核 15 款应用标价，中位起步 $9.99/月，多数不是本周调价。该报告写 Chai 自称截至 2026-10-01 年化收入 1.2 亿美元（公司自报、未经审计），日期在上期覆盖之前，仅观察。<a href="https://aicompanionsindex.com/reports/2026-12" target="_blank" rel="noopener">月报</a></p>
+<p>Kindroid 11/30 说明：有效付费视为核验，礼品码不算；被判定可能未成年的免费账号须 30 天内订阅或走 Yoti。<a href="https://kindroid.ai/v2/docs/age-verification/" target="_blank" rel="noopener">帮助中心</a></p>
+</div></details></section>
+
+<section id="grow"><h2>增长打法</h2>
+<ul class="b1">
+<li>Secrets 用降临日历和补领钥匙做节日回访；解锁媒体可再创作。仅观察。</li>
+<li>Candy 高频轮换 Shorts 与推荐位，可对照进行中的 <a href="https://linear.app/sexloop/issue/SEX-503" target="_blank" rel="noopener">SEX-503</a>，不要用禁忌亲属题材。</li>
+<li>Instagram / Facebook：写实角色图要加 AI 标签，否则失去推荐；标签本身不降权。仅观察。</li>
+<li>OurDream、GoLove 官方 X 本期没有产品公告（广告模板 / 大量回复）。</li>
+</ul>
+</section>
+
+<section id="risk"><h2>合规风险</h2>
+<ul class="b1">
+<li><b>已生效</b>：欧盟 Regulation 2026/1744，12/2 起适用，罚款最高 €3500 万或全球营业额 7%。征求意见至 1/8，不是上线前提。已建 <a href="https://linear.app/sexloop/issue/SEX-536" target="_blank" rel="noopener">SEX-536</a>。<a href="https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en" target="_blank" rel="noopener">委员会</a></li>
+<li><b>现行审查</b>：澳大利亚 eSafety 评估 Candy 年龄核验，尚无结论。已建 <a href="https://linear.app/sexloop/issue/SEX-537" target="_blank" rel="noopener">SEX-537</a>，不要并进 SEX-528。<a href="https://www.brisbanetimes.com.au/technology/australian-led-ai-porn-company-under-scrutiny-over-age-checks-20261130-p61h9v.html" target="_blank" rel="noopener">报道</a></li>
+<li><b>平台规则</b>：Instagram 未标注写实 AI 移出推荐。仅观察。</li>
+<li>苹果 Dating and Relationships 截止仍为 2027-01-12，见 SEX-508。上期已报的英澳新法和科罗拉多/纽约条文本期无新文本，不重复。</li>
+</ul>
+</section>
+
+<section id="act"><h2>行动建议</h2>
+<div class="acts">
+<div class="ac bor"><h3>借鉴</h3>
+<ul>
+<li>短剧 <a href="https://linear.app/sexloop/issue/SEX-503" target="_blank" rel="noopener">SEX-503</a> 可参考轮换测试和「解锁媒体可留存」，不要主推禁忌亲属题材。</li>
+<li>授权分身 <a href="https://linear.app/sexloop/issue/SEX-514" target="_blank" rel="noopener">SEX-514</a> 的书面同意可直接接到 SEX-536。</li>
+</ul></div>
+<div class="ac def"><h3>防守</h3>
+<ul>
+<li><b>马上排期 SEX-508</b>：已开 21 天，还剩 36 天。</li>
+<li>新条目 <a href="https://linear.app/sexloop/issue/SEX-536" target="_blank" rel="noopener">SEX-536</a>：先盘点真人照/脸部参考，不要和 515 合并，不要重建 509。</li>
+<li>新条目 <a href="https://linear.app/sexloop/issue/SEX-537" target="_blank" rel="noopener">SEX-537</a>：先看澳区流量；不要把注册或付费当成唯一核验。</li>
+<li>英区核验仍走 <a href="https://linear.app/sexloop/issue/SEX-527" target="_blank" rel="noopener">SEX-527</a>；未授权真人形象 <a href="https://linear.app/sexloop/issue/SEX-515" target="_blank" rel="noopener">SEX-515</a> 应在自定义（496）放大前落地。</li>
+</ul></div>
+<div class="ac try"><h3>值得试</h3>
+<ul>
+<li>若在 IG / FB 发写实角色图，发布时加 AI 标签。仅观察，不新建需求。</li>
+<li>「仅观察」：C.AI 听证 12/14–15、流量榜未刷新、Kindroid 付费核验、Secrets 降临日历、Chai 自称 10 月 $1.2 亿年化。</li>
+</ul></div>
+</div>
+</section>
+
+<section id="more"><h2>值得关注</h2>
+<ul class="b1">
+<li><a href="https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en" target="_blank" rel="noopener">欧盟委员会：禁令开始适用</a> · <a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply" target="_blank" rel="noopener">新闻稿与 DSA 询问</a> · <a href="https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate" target="_blank" rel="noopener">草案征求意见（至 1/8）</a></li>
+<li><a href="https://ppc.land/smirks-and-pangs-wins-character-ai-auction-for-app-and-chats-at-24-7m/" target="_blank" rel="noopener">PPC Land：$24.7M 拍卖</a> · <a href="https://elevenflo.com/cases/character-technologies-inc-20283/analysis" target="_blank" rel="noopener">ElevenFlo</a></li>
+<li><a href="https://www.brisbanetimes.com.au/technology/australian-led-ai-porn-company-under-scrutiny-over-age-checks-20261130-p61h9v.html" target="_blank" rel="noopener">布里斯班时报：Candy 与 eSafety</a> · <a href="https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content" target="_blank" rel="noopener">Instagram 标注说明</a></li>
+<li><a href="https://elizareport.com/changelog/" target="_blank" rel="noopener">Eliza changelog</a> · <a href="https://ourdream.ai/updates" target="_blank" rel="noopener">OurDream 更新</a> · <a href="https://wiki.secrets.ai/extra/changelog" target="_blank" rel="noopener">Secrets changelog</a> · <a href="https://aihaven.com/new/" target="_blank" rel="noopener">AI Haven New</a></li>
+</ul>
+<p class="note">X：OurDream 官方账号本期仍是获客广告模板；GoLove 官方账号仍在大量回复，没有产品公告。Eliza 12/2 对 C.AI 的记录仍写「卷宗尚未说明拍卖是否举行」，已被其后报道更新。</p>
+</section>
+</main>
+<footer>SEXLOOP · 情报研究部 · 2026-12-07 · 只写增量，不编造来源</footer>
+</body></html>
